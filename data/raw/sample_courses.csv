@@ -1,0 +1,13 @@
+course_title,course_url,provider,instructor_name,rating,num_reviews,price,duration,level,description
+"Introduction to Python Programming","https://coursera.org/learn/python","Coursera","Dr. Jane Smith",4.5,2500,49.99,40,"Beginner","Learn Python from scratch with hands-on projects"
+"Machine Learning Fundamentals","https://coursera.org/learn/ml","Coursera","Dr. John Doe",4.7,1800,59.99,50,"Intermediate","Comprehensive introduction to machine learning algorithms"
+"Data Science with Python","https://udemy.com/data-science-python","Udemy","Prof. Alice Johnson",4.6,3200,39.99,35,"Intermediate","Master data analysis with pandas, numpy, and matplotlib"
+"Deep Learning Specialization","https://coursera.org/learn/deep-learning","Coursera","Andrew Ng",4.8,5000,79.99,60,"Advanced","Complete deep learning course with neural networks"
+"Statistics for Data Science","https://edx.org/statistics-data-science","edX","Dr. Robert Brown",4.4,1200,0,30,"Beginner","Essential statistics concepts for data scientists"
+"SQL for Data Analysis","https://udemy.com/sql-data-analysis","Udemy","Mike Wilson",4.5,2800,29.99,25,"Beginner","Learn SQL for database querying and analysis"
+"Advanced Machine Learning","https://coursera.org/advanced-ml","Coursera","Dr. Sarah Lee",4.6,1500,69.99,45,"Advanced","Advanced ML techniques including ensemble methods"
+"Python for Data Science","https://nptel.ac.in/python-data-science","NPTEL","Dr. Rajesh Kumar",4.3,800,0,40,"Intermediate","Comprehensive Python course for data science"
+"Natural Language Processing","https://coursera.org/nlp","Coursera","Dr. Emily Chen",4.7,2200,59.99,35,"Advanced","Text processing and NLP with Python"
+"Computer Vision Basics","https://udemy.com/computer-vision","Udemy","Dr. Alex Rodriguez",4.4,1900,49.99,30,"Intermediate","Introduction to computer vision and image processing"
+
+
